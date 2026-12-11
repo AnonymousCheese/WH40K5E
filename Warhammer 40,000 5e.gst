@@ -209,7 +209,7 @@
         <categoryLink name="Dedicated Transport" id="0746-293e-1ad3-e420" hidden="false" targetId="168b-a772-94f7-83f5"/>
         <categoryLink name="Unique" id="8d64-1a3e-bef0-7218" hidden="false" targetId="1f0d-7d41-7ef9-ce4a"/>
         <categoryLink name="Configuration" id="b6cf-af43-baa4-dec7" hidden="false" targetId="525f-0a42-3f5c-5613"/>
-        <categoryLink name="Super-Heavy" id="6881-e058-caaa-afbe" hidden="false" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="6881-e058-caaa-afbe" hidden="false" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
     </forceEntry>
   </forceEntries>
@@ -1628,6 +1628,11 @@ At the beginning of the Shooting phase, pick any one point along the bombing cor
 Place the Apocalyptic Barrage Template centred on the target point, then resolve the hits as described in the appropriate model&apos;s datasheet.</characteristic>
       </characteristics>
     </profile>
+    <profile name="Titan Close-combat Weapon" id="bce6-a45a-2a27-ff77" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+      <characteristics>
+        <characteristic name="Ability" typeId="2113-98a2-4376-a94c">Each Titan Close Combat Weapon adds three extra close combat attacks to the profile of the unit. It also confers the destroyer rule to all the walker&apos;s close combat attacks. Note that the Stomp special rule is not affected by either of these bonuses. The enemy may apply a weapon destroyed result against a Titan close-combat weapon, which counts as a Primary Weapon. If the weapon is destroyed - the walker loses the three extra attacks and the destroyer rule in close combat.</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Rapid Fire" id="b8cf-e92b-ef14-d1e4" hidden="false" publicationId="ad9c-8597-0188-2ba0">
@@ -2297,6 +2302,15 @@ They cannot use the Damage Control Rule.</description>
     </rule>
     <rule name="Apocalyptic Barrage Template" id="fcf4-1963-afd6-8123" hidden="false">
       <description>To use this blast template, place it with the centre on an enemy model anywhere in line of sight of the weapon firing and then measure the range (if applicable). If the centre is in range, the weapon has hit and the barrage is left in place, otherwise it is removed. The player may rotate it around its centre to any final position. Once done, roll a number of dice equal to the number in the brackets and compare the results with the number on the template. Each dice result indicated which one of the round areas making up the template has been covered by an explosion are hit at full strength (much in the same way as template weapons, except that covers saves apply as normal). Resolve the explosion on each area in turn, in any order chosen by the firer.</description>
+    </rule>
+    <rule name="Hover Mode" id="9d95-4678-eb52-da57" hidden="false">
+      <description>When a unit with this ability is about to move, you may decide to move it either as a skimmer or as a flyer for that turn. The model will follow all the rules for either Flyers or skimmers (depending on how you chose to move it) until the beginning of your next turn. For example, if a vehicle moves as a skimmer that turn, transported troops can disembark normally, the vehicle may not execute a bombing run, and the vehicle does count as a scoring unit if it is the last turn of the game! 
+
+
+Vehicles with the Hover Mode rule can start the game in Strategic Reserve or be set up normally as a skimmer during deployment. If kept in strategic reserve, when they become available they can choose to enter the game either moving as a flyer (i.e. appearing anywhere on the table) or as a skimmer (i.e. moving onto the table from the appropriate table edge).</description>
+    </rule>
+    <rule name="Inferno!" id="eb48-a5c5-68bd-6de3" hidden="false">
+      <description>Execute a Bombing run and then place the Hellstorm template anywhere along the bombing corridor, with the large end towards the flyer. The template is then moved 3D6 forward along the bombing corridor towards the flyer (Hits are only scored after the template has moved). Once the template is in place, hits are determined as described in the weapons datasheet (No cover saves apply)</description>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
@@ -4521,11 +4535,6 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <selectionEntry name="Hide Homebrew Units" id="0d75-b87c-69ae-f778" defaultAmount="1" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="d847-745c-29eb-88c3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-        </selectionEntry>
-        <selectionEntry name="Hide Apocalypse Units" id="7a0f-60e9-0b8f-41f9" defaultAmount="1" hidden="false" import="true" type="upgrade">
-          <constraints>
-            <constraint id="8391-61a9-bdee-c97a" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
         </selectionEntry>
         <selectionEntry name="Hide Forge World Units" id="484c-5d0e-ee6d-1ece" defaultAmount="1" hidden="false" import="true" type="upgrade">

@@ -114,6 +114,137 @@
       <description>Items labelled as &apos;Special issue&apos; may only be included once in your army, and only by models whose army list states they may take Special Issue systems.</description>
     </rule>
   </rules>
+  <selectionEntries>
+    <selectionEntry name="Barracuda Air Superiority Fighter" id="135f-21df-df6d-e515" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Apocalypse" id="0fca-a210-0d72-c272" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="220"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Flyer" id="73e9-a4ab-d723-ef3e" hidden="false" targetId="f219-1213-d07f-f369" type="rule"/>
+        <infoLink name="Ion Cannon" id="2389-f77a-ec91-e5e7" hidden="false" targetId="ff89-d19b-9322-0a8a" type="profile"/>
+        <infoLink name="Burst Cannon" id="66cf-13d4-47bb-fe01" hidden="false" targetId="f287-d7e7-db30-4fb4" type="profile"/>
+        <infoLink name="Burst Cannon" id="eaea-7b8a-72b3-dd89" hidden="false" targetId="f287-d7e7-db30-4fb4" type="profile"/>
+        <infoLink name="Twin-linked Missile Pod" id="d89c-c781-1d7c-9698" hidden="false" targetId="9c53-60d8-be94-c392" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Barracuda Air Superiority Fighter" id="7dfe-f000-d2c8-cc71" hidden="false" typeId="0092-3322-1b28-b657" typeName="Vehicle">
+          <characteristics>
+            <characteristic name="BS" typeId="b539-c71b-9239-8da0">3</characteristic>
+            <characteristic name="F" typeId="84f1-6495-b3c8-6025">10</characteristic>
+            <characteristic name="S" typeId="38b6-8429-f0fd-11cb">10</characteristic>
+            <characteristic name="R" typeId="10a0-8c50-f9d5-466b">10</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Seeker Missile" id="d64d-dcb8-897b-3c01" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="a78a-bfe6-d20f-3af3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Seeker Missile" id="80f6-72d0-24e7-8fdd" hidden="false" targetId="3f3a-1c2a-5f36-7a6f" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Great Knarloc Pack" id="2e5c-108a-72a1-e931" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Apocalypse" id="a296-96cf-0c96-c02a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack" id="73bf-1633-7708-599a" hidden="false">
+          <constraints>
+            <constraint id="667e-a8b5-d89b-0ef7" field="selections" scope="self" shared="true" type="min" value="1"/>
+            <constraint id="b8df-26ec-6b09-03cf" field="selections" scope="self" shared="true" type="max" value="10"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Great Knarloc" id="30c3-3bc1-b485-6563" hidden="false" import="true" type="model">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="60"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Fleet" id="b762-e039-16b4-3215" hidden="false" targetId="3748-79f1-e937-8650" type="profile"/>
+                <infoLink name="Fieldcraft" id="a12a-44c8-2934-7850" hidden="false" targetId="1754-0c8b-286a-5a5e" type="profile"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Great Knarloc" id="85d1-b876-a2e2-d7a6" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                    <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+                    <characteristic name="S" typeId="09af-e927-0c3c-9d88">6</characteristic>
+                    <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">5</characteristic>
+                    <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+                    <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+                    <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">7</characteristic>
+                    <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">6+</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Sharp Beak" id="8489-624b-2044-bf07" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+                  <characteristics>
+                    <characteristic name="Ability" typeId="2113-98a2-4376-a94c">The bearer&apos;s melee attacks benefit from Rending</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Weapon-mounts" id="f2c7-4b70-5c46-9bd3" hidden="false">
+                  <constraints>
+                    <constraint id="497b-bd9c-3fbd-1d1f" field="selections" scope="self" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Kroot Bolt thrower" id="440a-c830-e308-7c83" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="5840-a7e2-48a3-9a60" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+                      </costs>
+                      <profiles>
+                        <profile name="Kroot Bolt thrower" id="4c5a-2f72-65d0-d4e9" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                          <characteristics>
+                            <characteristic name="Range" typeId="9b9e-0c24-e409-a801">36&quot;</characteristic>
+                            <characteristic name="Str." typeId="1ebc-896c-43de-904a">6</characteristic>
+                            <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">6</characteristic>
+                            <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 1, Blast</characteristic>
+                            <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                    </selectionEntry>
+                    <selectionEntry name="Twin-linked Kroot Gun" id="df6c-a437-fa10-875b" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="06c8-dc9a-0cdf-917c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+                      </costs>
+                      <profiles>
+                        <profile name="Twin-linked Kroot Gun" id="66b1-19bb-63e7-5b08" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                          <characteristics>
+                            <characteristic name="Range" typeId="9b9e-0c24-e409-a801">48&quot;</characteristic>
+                            <characteristic name="Str." typeId="1ebc-896c-43de-904a">7</characteristic>
+                            <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">4</characteristic>
+                            <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Rapid Fire, Twin-linked</characteristic>
+                            <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+  </selectionEntries>
   <sharedProfiles>
     <profile name="Burst Cannon" id="f287-d7e7-db30-4fb4" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
       <characteristics>
@@ -828,6 +959,20 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">5</characteristic>
         <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 3, Twin-linked</characteristic>
         <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+      </characteristics>
+    </profile>
+    <profile name="Twin-linked Missile Pod" id="9c53-60d8-be94-c392" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+      <characteristics>
+        <characteristic name="Range" typeId="9b9e-0c24-e409-a801">36&quot;</characteristic>
+        <characteristic name="Str." typeId="1ebc-896c-43de-904a">7</characteristic>
+        <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">4</characteristic>
+        <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 2, Twin-linked</characteristic>
+        <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+      </characteristics>
+    </profile>
+    <profile name="Fieldcraft" id="1754-0c8b-286a-5a5e" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+      <characteristics>
+        <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Kroot gain +1 to their Cover Save in woods or jungles. Kroot in woods or jungles do not have to roll a Difficult Terrain test; they can always move up to 6&quot;</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -4594,12 +4739,10 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kroot Carnivore Squad" id="d2bd-5811-8c85-6079" hidden="false" import="true" type="unit">
+      <infoLinks>
+        <infoLink name="Fieldcraft" id="f658-02e6-e99e-5555" hidden="false" targetId="1754-0c8b-286a-5a5e" type="profile"/>
+      </infoLinks>
       <profiles>
-        <profile name="Fieldcraft" id="1754-0c8b-286a-5a5e" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Kroot gain +1 to their Cover Save in woods or jungles. Kroot in woods or jungles do not have to roll a Difficult Terrain test; they can always move up to 6&quot;</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Kroot Infiltrate" id="ac30-8529-1c1d-5a9c" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="e24a-6018-20cf-d76c">If the unit does not contain a Krootox rider, it may infiltrate if the mission permits it.</characteristic>

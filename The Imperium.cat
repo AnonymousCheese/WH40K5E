@@ -177,8 +177,7 @@
             <characteristic name="Description" typeId="e24a-6018-20cf-d76c">In the Shooting phase the Warhound may divert some of the energy from its primary weapons towards its legs, so it can choose to:
 -Fire all available weapons, as normal
 -Fire a single Primary Weapon and move an extra D6&quot; (as per the Fleet of Foot rule)
--Fire no weapons and move an extra 2D6&quot; (as per the Fleet of Foot rule)
-</characteristic>
+-Fire no weapons and move an extra 2D6&quot; (as per the Fleet of Foot rule)</characteristic>
           </characteristics>
         </profile>
         <profile name="Reactor Meltdown" id="f8e2-4619-6e82-dbfb" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
@@ -457,11 +456,6 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
         <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
       </characteristics>
     </profile>
-    <profile name="Titan Close-combat Weapon" id="bce6-a45a-2a27-ff77" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
-      <characteristics>
-        <characteristic name="Ability" typeId="2113-98a2-4376-a94c">Each Titan Close Combat Weapon adds three extra close combat attacks to the profile of the unit. It also confers the destroyer rule to all the walker&apos;s close combat attacks. Note that the Stomp special rule is not affected by either of these bonuses. The enemy may apply a weapon destroyed result against a Titan close-combat weapon, which counts as a Primary Weapon. If the weapon is destroyed - the walker loses the three extra attacks and the destroyer rule in close combat.</characteristic>
-      </characteristics>
-    </profile>
     <profile name="Bomb" id="573a-0df7-343d-c3ff" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
       <characteristics>
         <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Bomb</characteristic>
@@ -481,9 +475,4 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
-  <sharedRules>
-    <rule name="Inferno!" id="eb48-a5c5-68bd-6de3" hidden="false">
-      <description>Execute a Bombing run and then place the Hellstorm template anywhere along the bombing corridor, with the large end towards the flyer. The template is then moved 3D6 forward along the bombing corridor towards the flyer (Hits are only scored after the template has moved). Once the template is in place, hits are determined as described in the weapons datasheet (No cover saves apply) </description>
-    </rule>
-  </sharedRules>
 </catalogue>

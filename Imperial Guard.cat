@@ -286,99 +286,43 @@
     </entryLink>
     <entryLink name="Baneblade" id="153f-d458-3027-effe" hidden="false" import="true" targetId="dded-2c7b-b274-21de" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="1f84-f11d-ae12-7320" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="1f84-f11d-ae12-7320" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Hellhammer" id="92c4-3a01-7a4b-2d84" hidden="false" import="true" targetId="a7b4-ab1b-460d-1462" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="2845-63fd-0f6b-2db7" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="2845-63fd-0f6b-2db7" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Stormlord" id="bf9c-0cb3-c3e9-032e" hidden="false" import="true" targetId="49ac-5b0b-e6e7-898e" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="90bf-7373-4de6-1d3e" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="90bf-7373-4de6-1d3e" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Banehammer" id="ed7e-2acf-a854-d5d1" hidden="false" import="true" targetId="83fe-ebc3-74fb-fb12" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="0b6f-30a9-48d4-211a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="0b6f-30a9-48d4-211a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Banesword" id="f544-8705-789b-2eb8" hidden="false" import="true" targetId="5384-55a5-29ea-625f" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="ead8-3cad-40fc-9d52" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="ead8-3cad-40fc-9d52" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Doomhammer" id="2674-7beb-a73e-96eb" hidden="false" import="true" targetId="5b2c-1fca-432a-2695" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="18fe-c4f4-d2b6-ae74" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="18fe-c4f4-d2b6-ae74" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Shadowsword" id="144d-b16c-ee30-573a" hidden="false" import="true" targetId="5e28-dd39-2b56-9bf5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3d7a-51dd-8c97-be3f" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="3d7a-51dd-8c97-be3f" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Stormsword" id="15eb-e2f5-5632-745c" hidden="false" import="true" targetId="296c-978b-a41e-1067" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="a11f-2485-8094-fa4e" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="a11f-2485-8094-fa4e" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="7a0f-60e9-0b8f-41f9" childName="Hide Apocalypse Units" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </entryLink>
     <entryLink name="Vendetta Gunship Squadron" id="e0aa-3821-ffd9-3eef" hidden="false" import="true" targetId="a01b-097a-2a17-45b1" type="selectionEntry">
       <categoryLinks>
@@ -2985,6 +2929,8 @@ Any unit with this special rule that is removed from play may be brought back in
               <infoLinks>
                 <infoLink name="Frag Grenades" id="4e1b-6b9f-0341-8929" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile"/>
                 <infoLink name="Look Out - Arghh!" id="b840-1931-6ada-a0f1" hidden="false" targetId="c50b-ca51-2909-c0d7" type="rule"/>
+                <infoLink name="Close-Combat Weapon" id="b2a4-c91c-348f-5166" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile"/>
+                <infoLink name="Laspistol" id="b6d4-7fc9-24d5-583b" hidden="false" targetId="e061-dada-0483-3fff" type="profile"/>
               </infoLinks>
               <profiles>
                 <profile name="Bodyguard" id="7132-47eb-50ed-33e6" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
@@ -3001,84 +2947,6 @@ Any unit with this special rule that is removed from play may be brought back in
                   </characteristics>
                 </profile>
               </profiles>
-              <selectionEntryGroups>
-                <selectionEntryGroup name="Melee Weapon" id="26ab-e152-a9c1-7c27" defaultSelectionEntryId="c412-9c9e-d63c-1b1b" hidden="false">
-                  <constraints>
-                    <constraint id="6d9b-7f26-a020-308a-min" field="selections" scope="self" shared="true" type="min" value="1"/>
-                    <constraint id="6d9b-7f26-a020-308a-max" field="selections" scope="self" shared="true" type="max" value="1"/>
-                  </constraints>
-                  <selectionEntries>
-                    <selectionEntry name="Close Combat Weapon" id="c412-9c9e-d63c-1b1b" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="03a9-d472-881b-4bcb" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                      </constraints>
-                      <infoLinks>
-                        <infoLink name="Close-Combat Weapon" id="24d0-48fd-3de7-05ab" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile"/>
-                      </infoLinks>
-                    </selectionEntry>
-                    <selectionEntry name="Power Weapon" id="0496-7e19-3338-863e" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="229f-0280-0f26-22e7" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                      </constraints>
-                      <costs>
-                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
-                      </costs>
-                      <infoLinks>
-                        <infoLink name="Power Weapon" id="cbb9-b5bc-2e64-d726" hidden="false" targetId="31dd-6647-d267-e3c2" type="profile"/>
-                      </infoLinks>
-                    </selectionEntry>
-                    <selectionEntry name="Power Fist" id="f7d2-57fe-dfac-c73d" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="157c-14e0-89c0-1106" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                      </constraints>
-                      <costs>
-                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
-                      </costs>
-                      <infoLinks>
-                        <infoLink name="Power Fist" id="7fd6-7583-1a4c-9821" hidden="false" targetId="cc61-3ec6-0369-8cd8" type="profile"/>
-                      </infoLinks>
-                    </selectionEntry>
-                  </selectionEntries>
-                </selectionEntryGroup>
-                <selectionEntryGroup name="Weapon" id="0c54-253b-5759-b488" defaultSelectionEntryId="7407-09b3-3d3c-fb84" hidden="false">
-                  <constraints>
-                    <constraint id="d225-412e-15fe-687e-min" field="selections" scope="self" shared="true" type="min" value="1"/>
-                    <constraint id="d225-412e-15fe-687e-max" field="selections" scope="self" shared="true" type="max" value="1"/>
-                  </constraints>
-                  <selectionEntries>
-                    <selectionEntry name="Laspistol" id="7407-09b3-3d3c-fb84" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="243f-0c19-6fc4-45ca" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-                      </constraints>
-                      <infoLinks>
-                        <infoLink name="Laspistol" id="7a70-1873-af54-2ba1" hidden="false" targetId="e061-dada-0483-3fff" type="profile"/>
-                      </infoLinks>
-                    </selectionEntry>
-                    <selectionEntry name="Bolt Pistol" id="9aa9-3aed-e672-e775" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="9c69-8ecd-e125-e229" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-                      </constraints>
-                      <costs>
-                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="2"/>
-                      </costs>
-                      <infoLinks>
-                        <infoLink name="Bolt Pistol" id="ff60-c644-7b96-b8b5" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
-                      </infoLinks>
-                    </selectionEntry>
-                    <selectionEntry name="Plasma Pistol" id="ba2d-1d04-d15f-b420" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="daf3-e548-a780-b1ce" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-                      </constraints>
-                      <costs>
-                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
-                      </costs>
-                      <infoLinks>
-                        <infoLink name="Plasma Pistol" id="8347-6200-7161-f605" hidden="false" targetId="b62f-861c-897a-2966" type="profile"/>
-                      </infoLinks>
-                    </selectionEntry>
-                  </selectionEntries>
-                </selectionEntryGroup>
-              </selectionEntryGroups>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
@@ -10489,7 +10357,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Baneblade" id="dded-2c7b-b274-21de" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="b046-6a4d-780d-54a2" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="b046-6a4d-780d-54a2" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="500"/>
@@ -10654,7 +10522,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Hellhammer" id="a7b4-ab1b-460d-1462" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="ae27-dd38-a971-e5a4" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="ae27-dd38-a971-e5a4" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="500"/>
@@ -10818,7 +10686,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Stormlord" id="49ac-5b0b-e6e7-898e" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="0059-9ac3-11a8-5280" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="0059-9ac3-11a8-5280" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="500"/>
@@ -10997,7 +10865,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Banehammer" id="83fe-ebc3-74fb-fb12" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="1485-6ad7-a158-8d04" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="1485-6ad7-a158-8d04" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="460"/>
@@ -11190,7 +11058,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Banesword" id="5384-55a5-29ea-625f" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="0181-75f6-ce24-b338" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="0181-75f6-ce24-b338" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="480"/>
@@ -11371,7 +11239,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Doomhammer" id="5b2c-1fca-432a-2695" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="b105-cac9-4f61-d14a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="b105-cac9-4f61-d14a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="470"/>
@@ -11559,7 +11427,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Shadowsword" id="5e28-dd39-2b56-9bf5" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="1720-6eef-9ada-7d21" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="1720-6eef-9ada-7d21" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="500"/>
@@ -11740,7 +11608,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Stormsword" id="296c-978b-a41e-1067" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="bc69-77f2-0c54-1942" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+        <categoryLink name="Apocalypse" id="bc69-77f2-0c54-1942" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="530"/>

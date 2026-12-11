@@ -13174,6 +13174,17 @@ The target does not change facing and will stop if it comes within 1&quot; or di
                         <infoLink name="Close-Combat Weapon" id="6a4c-6baf-9e08-f996" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
+                    <selectionEntry name="Infernus Pistol" id="ae4c-79ee-c7eb-4d3a" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="dae3-66d0-8f7d-0c87" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Inferno Pistol" id="199f-d36f-c738-0b2e" hidden="false" targetId="75d9-90dc-0e9d-254a" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
               </selectionEntryGroups>
@@ -14154,7 +14165,7 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
                         <constraint id="13a3-46ec-8da0-37e4" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
                       <costs>
-                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Lascannon" id="8af2-096b-0b60-62ad" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
@@ -14708,7 +14719,7 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
             <constraint id="3dfb-f16f-4912-31f5" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="50"/>
           </costs>
         </entryLink>
       </entryLinks>

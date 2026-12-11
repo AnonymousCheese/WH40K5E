@@ -565,6 +565,315 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
+    <selectionEntry name="Terminus Ultra Land Raider" id="a2c5-499e-9ec2-4f7d" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Apocalypse" id="4541-7476-f8bf-258f" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="300"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Twin-linked Lascannon" id="9254-f537-f699-907c" hidden="false" targetId="e50f-e49c-148c-4aee" type="profile"/>
+        <infoLink name="Twin-linked Lascannon" id="6e10-75a9-d4cf-4b10" hidden="false" targetId="e50f-e49c-148c-4aee" type="profile"/>
+        <infoLink name="Twin-linked Lascannon" id="5431-0f16-afdb-f24e" hidden="false" targetId="e50f-e49c-148c-4aee" type="profile"/>
+        <infoLink name="Lascannon" id="92a8-deba-d11f-527b" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
+        <infoLink name="Lascannon" id="ec86-60fe-23bf-4e84" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
+        <infoLink name="Smoke Launchers" id="8005-29e6-b104-58ff" hidden="false" targetId="180e-ad4b-4df0-81ae" type="profile"/>
+        <infoLink name="Searchlight" id="4380-b487-f2a2-754b" hidden="false" targetId="589c-c16c-2ed7-61f9" type="profile"/>
+        <infoLink name="Tank" id="fa6e-8396-62d6-b578" hidden="false" targetId="3475-46b4-28e6-8fb0" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Terminus Ultra Land Raider" id="a9f8-3a1a-c2b7-2126" hidden="false" typeId="0092-3322-1b28-b657" typeName="Vehicle">
+          <characteristics>
+            <characteristic name="BS" typeId="b539-c71b-9239-8da0">4</characteristic>
+            <characteristic name="F" typeId="84f1-6495-b3c8-6025">14</characteristic>
+            <characteristic name="S" typeId="38b6-8429-f0fd-11cb">14</characteristic>
+            <characteristic name="R" typeId="10a0-8c50-f9d5-466b">14</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Power of the Machine Spirit" id="d942-6c05-0d29-597f" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">A Land Raider can fire one more weapon than would normally be permitted. In addition, this weapon can be fired at a different target unit to any other weapons, subject to the normal rules for shooting.
+
+
+Therefore, a Land Raider that has moved at combat speed can fire two weapons, and a Land Raider that has either moved at cruising speed, or has suffered a &apos;crew stunned&apos; or &apos;crew shaken&apos; result can fire a single weapon.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Power Overload" id="0965-5ef2-cb38-0749" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">If you roll four or more 1s to hit with this unit (before re-rolls for twin-linked), this unit suffers a single penetrating hit after its shooting has been resolved.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Upgrades" id="a8ae-cf69-509e-f631" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Storm Bolter" id="8bd2-a788-4d9c-1533" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="6fd2-8c47-1433-4c5e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Storm Bolter" id="26ee-68d4-f4dc-5edf" hidden="false" targetId="a37b-6942-f8fb-4aee" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Hunter-killer Missile" id="67af-0d86-1a04-0be7" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="c811-cee4-cf3b-010d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Hunter-Killer Missile" id="1b22-b54e-3eea-b395" hidden="false" targetId="ecc5-0991-ef00-23ac" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Multi-melta" id="7de4-89a9-1bf6-82fb" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="bf60-3777-9f5d-3a16" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Multi-melta" id="8d72-e5b8-32cc-b9f9" hidden="false" targetId="0b59-dfc6-9696-0b99" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Extra Armour" id="56ce-bbdd-0983-fc2f" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8ebe-59fe-dcd2-bdb2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Extra Armour" id="8393-85b0-c618-d4af" hidden="false" targetId="ec58-94f7-12e5-a9b9" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Thunderhawk Gunship" id="8f53-1c25-feb4-722f" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Apocalypse" id="c26a-ddf7-02e7-b956" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="900"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Hover Mode" id="4da9-f365-de87-6620" hidden="false" targetId="9d95-4678-eb52-da57" type="rule"/>
+        <infoLink name="Flyer" id="4182-b960-71c7-8e17" hidden="false" targetId="f219-1213-d07f-f369" type="rule"/>
+        <infoLink name="Super-Heavy Vehicle" id="466c-6153-2e33-5cce" hidden="false" targetId="d740-8c38-4a3f-9f85" type="rule"/>
+        <infoLink name="Twin-linked Heavy Bolter" id="8375-a8a0-72da-0ae9" hidden="false" targetId="684d-431d-f854-d4fd" type="profile"/>
+        <infoLink name="Twin-linked Heavy Bolter" id="a342-0bb1-6956-b4e6" hidden="false" targetId="684d-431d-f854-d4fd" type="profile"/>
+        <infoLink name="Twin-linked Heavy Bolter" id="2751-71e2-046f-0aa9" hidden="false" targetId="684d-431d-f854-d4fd" type="profile"/>
+        <infoLink name="Twin-linked Heavy Bolter" id="ac2d-edb4-c02b-eca7" hidden="false" targetId="684d-431d-f854-d4fd" type="profile"/>
+        <infoLink name="Lascannon" id="fcf4-1b46-3df5-699f" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
+        <infoLink name="Lascannon" id="ced6-a863-edeb-f1e0" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Thunderhawk Gunship" id="1fa6-8bb9-bc98-f2ed" hidden="false" typeId="4f6f-b40f-36fb-7ece" typeName="Super-Heavy Vehicle">
+          <characteristics>
+            <characteristic name="BS" typeId="c083-0548-101e-0f69">4</characteristic>
+            <characteristic name="F" typeId="ccd0-0f66-453c-e26b">12</characteristic>
+            <characteristic name="S" typeId="3f4c-12d9-90e8-3794">12</characteristic>
+            <characteristic name="R" typeId="5972-c096-9c99-ea47">10</characteristic>
+            <characteristic name="Structure Points" typeId="0a2a-2e66-c248-4b50">3</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Ceramite Shielding" id="48bf-4202-f231-2afd" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Weapons with the &apos;Melta&apos; special rule never roll an extra dice for armour penetration against the Thunderhawk</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Hull Weapon" id="ca5f-a7db-4497-4e77" hidden="false">
+          <constraints>
+            <constraint id="cf8e-b3d6-e0ba-7d75-min" field="selections" scope="self" shared="true" type="min" value="1"/>
+            <constraint id="cf8e-b3d6-e0ba-7d75-max" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Thunderhawk Cannon" id="f06a-40cf-188c-a555" defaultAmount="1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="7cfe-7574-d758-61bb" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Thunderhawk Cannon" id="4379-9432-f5e9-e2cf" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">72&quot;</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Ordnance 1, 7&quot; Blast, Primary Weapon</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Turbo-laser Destructor" id="82fb-1026-8785-4fe6" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="e2a8-1b22-63d5-d4a6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <profiles>
+                <profile name="Turbo-laser Destructor" id="0c87-5877-b080-90dc" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">72&quot;</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">Destroyer</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">2</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 1, Large Blast, Primary Weapon</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Payload" id="94e6-3b99-b494-303a" hidden="false">
+          <constraints>
+            <constraint id="80e8-c165-9b19-312b-min" field="selections" scope="self" shared="true" type="min" value="1"/>
+            <constraint id="80e8-c165-9b19-312b-max" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Six Bomb Pylons" id="705b-359e-100f-d430" defaultAmount="1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="bf30-4634-f0df-2fe6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Six Bomb Pylons" id="9d13-3e11-8679-f5ae" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Bomb</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">6</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">4</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Apocalyptic Barrage (6)</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c">The Thunderhawk may drop two of it&apos;s six pylons in for each bombing run.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Six Hellstrike Missiles" id="154f-bef7-a7d3-3d62" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="2d4e-3aa7-4f9f-8baf" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Hellstrike Missiles" id="b782-89df-b31b-c6d5" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Unlimited</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 1, One-shot</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+                <profile name="Hellstrike Missiles" id="f149-0476-e87e-3746" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Unlimited</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 1, One-shot</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+                <profile name="Hellstrike Missiles" id="e94a-de05-4efd-81bb" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Unlimited</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 1, One-shot</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+                <profile name="Hellstrike Missiles" id="beaf-3b44-4c2f-8761" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Unlimited</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 1, One-shot</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+                <profile name="Hellstrike Missiles" id="a934-4053-6985-984d" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Unlimited</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 1, One-shot</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+                <profile name="Hellstrike Missiles" id="294b-3b71-e95a-464e" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Unlimited</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 1, One-shot</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Land Raider Terminus Ultra" id="457d-3746-22a3-2854" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Apocalypse" id="4aad-f2c3-a713-df92" hidden="false" primary="true" targetId="5968-f35e-18fd-612b"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="300"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Twin-linked Lascannon" id="2747-2bbf-58b1-6661" hidden="false" targetId="e50f-e49c-148c-4aee" type="profile"/>
+        <infoLink name="Twin-linked Lascannon" id="3efb-33a5-fc21-005e" hidden="false" targetId="e50f-e49c-148c-4aee" type="profile"/>
+        <infoLink name="Twin-linked Lascannon" id="b640-3a4b-b1ba-f4fe" hidden="false" targetId="e50f-e49c-148c-4aee" type="profile"/>
+        <infoLink name="Lascannon" id="f182-7934-5105-5b5e" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
+        <infoLink name="Lascannon" id="67a6-143c-4219-ba03" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
+        <infoLink name="Smoke Launchers" id="f3e1-f698-3357-8913" hidden="false" targetId="180e-ad4b-4df0-81ae" type="profile"/>
+        <infoLink name="Searchlight" id="55e6-e2e1-d4d2-2562" hidden="false" targetId="589c-c16c-2ed7-61f9" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Land Raider Terminus Ultra" id="b786-8694-10fc-8172" hidden="false" typeId="0092-3322-1b28-b657" typeName="Vehicle">
+          <characteristics>
+            <characteristic name="BS" typeId="b539-c71b-9239-8da0">4</characteristic>
+            <characteristic name="F" typeId="84f1-6495-b3c8-6025">14</characteristic>
+            <characteristic name="S" typeId="38b6-8429-f0fd-11cb">14</characteristic>
+            <characteristic name="R" typeId="10a0-8c50-f9d5-466b">14</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Power of the Machine Spirit" id="573d-9710-1948-088b" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">A Land Raider can fire one more weapon than would normally be permitted. In addition, this weapon can be fired at a different target unit to any other weapons, subject to the normal rules for shooting.
+
+
+Therefore, a Land Raider that has moved at combat speed can fire two weapons, and a Land Raider that has either moved at cruising speed, or has suffered a &apos;crew stunned&apos; or &apos;crew shaken&apos; result can fire a single weapon.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Power Overload" id="6025-1b0a-7a32-3fbd" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">If you roll four or more 1s to fire with this unit (before re-rolls for twin-linked) in a single shooting phase, the tank suffers a single penetrating hit after its shooting has been resolved.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Hunter-Killer Missile" id="4130-5216-e384-2a2e" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6f39-0b59-d49c-63b0" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Hunter-Killer Missile" id="1528-563d-036f-f83c" hidden="false" targetId="ecc5-0991-ef00-23ac" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
   </selectionEntries>
   <sharedProfiles>
     <profile name="Orbital Bombardment" id="bc8c-064b-c6cf-a4ba" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
@@ -6188,7 +6497,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       <profiles>
         <profile name="Heroic Intervention" id="5249-c21e-fa23-470c" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">If a Jump Pack equipped Vanguard Veteran squad arrives from deep strike, the player can elect for the squad to perform a Heroic Intervention - before the deep strike scatter dice are rolled. If he declares a Heroic Intervention, the Vanguard Veteran squad cannot shoot (or run) that turn, but can Assault (provided they are close enough). This ability cannot be used if an indipendent character has joined the Vanguard Veteran squad.</characteristic>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">If a Jump Pack equipped Vanguard Veteran squad arrives from deep strike, the player can elect for the squad to perform a Heroic Intervention - before the deep strike scatter dice are rolled. If he declares a Heroic Intervention, the Vanguard Veteran squad cannot shoot (or run) that turn, but can Assault (provided they are close enough). This ability cannot be used if an independent character has joined the Vanguard Veteran squad.</characteristic>
           </characteristics>
         </profile>
       </profiles>
