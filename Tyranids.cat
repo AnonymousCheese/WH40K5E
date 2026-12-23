@@ -270,7 +270,7 @@
         </profile>
         <profile name="Spore Cloud" id="d357-d486-1854-6e17" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">The Hierophant is surrounded by a cloud of corrosive spores. The spores will hit any model in base contact during the Assault phase, and strike with an Initiative of 1. They automatically and always wound on a 4+ (they cannot affect vehicles) </characteristic>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">The Hierophant is surrounded by a cloud of corrosive spores. The spores will hit any model in base contact during the Assault phase, and strike with an Initiative of 1. They automatically and always wound on a 4+ (they cannot affect vehicles)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -2602,13 +2602,6 @@ After this power has been used, but before any additional Wounds are gained due 
         <infoLink name="Flamespurt" id="0c2f-0485-f7f5-0706" hidden="false" targetId="6cef-235a-8b53-e760" type="profile"/>
         <infoLink name="Instinctive Behaviour - Feed" id="41f7-6b84-7464-1d35" hidden="false" targetId="033b-00cf-e0e1-c66c" type="profile"/>
       </infoLinks>
-      <modifiers>
-        <modifier field="hidden" type="set" value="true">
-          <conditions>
-            <condition childId="0d75-b87c-69ae-f778" childName="Hide Homebrew" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile name="Volatile" id="2157-f96c-ba94-ac70" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
