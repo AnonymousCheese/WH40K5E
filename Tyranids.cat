@@ -228,6 +228,42 @@
       </categoryLinks>
     </entryLink>
     <entryLink name="Custom Content" id="0dac-8535-ce50-f5a9" hidden="false" import="true" targetId="f04b-cec3-c568-abd9" type="selectionEntry"/>
+    <entryLink name="Malanthrope Brood" id="5653-0377-edd8-6642" hidden="false" import="true" targetId="63a9-822c-477a-fa6d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink targetId="ac8d-efba-1884-d3ad" id="fc83-c7a0-9465-7882" primary="true" name="HQ"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" id="2515-001b-c604-184b" includeChildSelections="true" childName="Hide Forge World Units"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Meiotic Spore" id="7331-a73f-f00d-d911" hidden="false" import="true" targetId="1ebe-7533-a2a4-d67d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink targetId="74fe-37c3-fbbf-849e" id="cb86-49f0-b32c-b31b" primary="true" name="Fast Attack"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" id="bc70-1631-a940-a910" includeChildSelections="true" childName="Hide Forge World Units"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Stone-Crusher Carnifex" id="8ffb-3e01-ac32-dc69" hidden="false" import="true" targetId="7b86-9b69-bc88-8549" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink targetId="9260-7d57-be5c-bd52" id="4b73-3828-a567-def8" primary="true" name="Heavy Support"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" id="7020-b0bf-8426-3f11" includeChildSelections="true" childName="Hide Forge World Units"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Hierophant Bio-Titan" id="8366-fe5b-eaba-df83" hidden="false" import="true" type="unit">
@@ -2972,7 +3008,7 @@ Protective Carapace: +1 to Toughness</characteristic>
             <constraint id="cb21-0f84-001a-7a25" field="selections" scope="self" shared="true" type="max" value="20"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Genestealer" id="0dc9-4216-acfc-1cff" hidden="false" import="true" type="model">
+            <selectionEntry name="Genestealer" id="0dc9-4216-acfc-1cff" hidden="false" import="true" type="model" defaultAmount="5">
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="14"/>
               </costs>
@@ -3019,7 +3055,7 @@ Protective Carapace: +1 to Toughness</characteristic>
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Broodlord" id="439f-071b-21e1-d3de" hidden="false" import="true" type="model">
+            <selectionEntry name="Broodlord" id="439f-071b-21e1-d3de" hidden="false" import="true" type="model" defaultAmount="0">
               <constraints>
                 <constraint id="be3f-c576-8058-b216" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -4698,6 +4734,13 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="0d75-b87c-69ae-f778" shared="true" childName="Hide Homebrew" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </selectionEntry>
     <selectionEntry name="Haruspex Brood" id="6fa3-901c-ff96-9d70" hidden="false" import="true" type="unit">
       <infoLinks>
@@ -4749,6 +4792,13 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="0d75-b87c-69ae-f778" shared="true" childName="Hide Homebrew" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </selectionEntry>
     <selectionEntry name="Neurogaunt Brood" id="c944-e22d-1fd0-37ef" hidden="false" import="true" type="unit">
       <infoLinks>
@@ -5255,6 +5305,148 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
           </profiles>
         </selectionEntry>
       </selectionEntries>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Malanthrope Brood" hidden="false" id="63a9-822c-477a-fa6d">
+      <selectionEntries>
+        <selectionEntry type="model" import="true" name="Malanthrope" hidden="false" id="a5cc-9168-0072-91fe" publicationId="2523-c82d-5a2f-e23d" page="73">
+          <infoLinks>
+            <infoLink name="Claws and Teeth" id="678c-7979-e810-f197" hidden="false" type="profile" targetId="7c9d-9e0a-cc00-defb" publicationId="7263-1a06-5469-04ab" page="83"/>
+          </infoLinks>
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0f14-c42d-4134-3b62"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="7d68-3437-0ebe-7b08"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="110"/>
+          </costs>
+          <profiles>
+            <profile name="Malanthrope" typeId="0967-823d-dd82-4e47" typeName="Unit" hidden="false" id="1047-cd1b-26af-30dd">
+              <characteristics>
+                <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">3</characteristic>
+                <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+                <characteristic name="S" typeId="09af-e927-0c3c-9d88">5</characteristic>
+                <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+                <characteristic name="W" typeId="4a81-ac45-a71c-c71e">4</characteristic>
+                <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+                <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+                <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+                <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+      <infoLinks>
+        <infoLink name="Monstrous Creature" id="7212-f7ad-23f8-5c0b" hidden="false" type="rule" targetId="6b1b-944b-162c-6851"/>
+        <infoLink name="Regeneration" id="7b3e-b3c8-5dfd-da1b" hidden="false" type="profile" targetId="e8d9-c24c-0ada-0f4a"/>
+        <infoLink name="Toxin Sacs" id="de33-f03a-d2ed-2cce" hidden="false" type="profile" targetId="bf9b-5f6f-7099-c9e8"/>
+        <infoLink name="Synapse Creature" id="fc56-1d37-3cc4-940a" hidden="false" type="profile" targetId="c532-63f6-20dd-0d6f"/>
+        <infoLink name="Toxic Miasma" id="ea78-8923-e553-9d1e" hidden="false" type="profile" targetId="f0af-7b7b-bae0-b9fe"/>
+        <infoLink name="Fleet" id="b070-9966-fca0-3fe0" hidden="false" type="profile" targetId="3748-79f1-e937-8650"/>
+        <infoLink name="Move Through Cover" id="3543-5504-6522-f78c" hidden="false" type="profile" targetId="25f7-501a-6b03-6c3b"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Prey Adaptation" typeId="ccb3-7790-3139-7975" typeName="Abilities" hidden="false" id="54a5-405e-69c8-4908" publicationId="2523-c82d-5a2f-e23d" page="72">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Once a Malanthrope brood has destroyed an enemy infantry unit (of any type) in an assault, both they and any friendly Tyranid model or unit within Synapse range of the Malanthrope brood (including the Malanthrope themselves) gain the Preferred Enemy special rule against the enemy type they have slain.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Meiotic Spore" hidden="false" id="1ebe-7533-a2a4-d67d">
+      <selectionEntries>
+        <selectionEntry type="model" import="true" name="Meiotic Spore" hidden="false" id="b6ac-0b44-6c57-00fc" publicationId="2523-c82d-5a2f-e23d" page="73">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3c87-dbad-7247-c07a"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="4cff-5621-e64e-5aff"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+          </costs>
+          <profiles>
+            <profile name="Meiotic Spore" typeId="0967-823d-dd82-4e47" typeName="Unit" hidden="false" id="a456-aa64-7388-0fcd">
+              <characteristics>
+                <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">1</characteristic>
+                <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+                <characteristic name="S" typeId="09af-e927-0c3c-9d88">1</characteristic>
+                <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+                <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                <characteristic name="I" typeId="8517-a46c-d6df-9c75">1</characteristic>
+                <characteristic name="A" typeId="a535-0722-3bc1-4d3c">0</characteristic>
+                <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">6</characteristic>
+                <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Meiotic Spore" typeId="8e6f-7553-28c5-95a0" typeName="Weapons" hidden="false" id="2646-6b29-3744-e088">
+              <characteristics>
+                <characteristic name="Range" typeId="9b9e-0c24-e409-a801">n/a</characteristic>
+                <characteristic name="Str." typeId="1ebc-896c-43de-904a">5</characteristic>
+                <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                <characteristic name="Type" typeId="1524-30c8-5da7-66ff">5&quot; Blast</characteristic>
+                <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c">Due to their bio-acid, Meiotic Spores roll 2D6+5 to penetrate vehicle armour.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+      <infoLinks>
+        <infoLink name="Deep Strike" id="656d-bf09-7c04-3f3e" hidden="false" type="profile" targetId="a4d9-aab7-6c66-e4da"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Movement" typeId="ccb3-7790-3139-7975" typeName="Abilities" hidden="false" id="795f-1eef-ce95-bd92" publicationId="2523-c82d-5a2f-e23d" page="73">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">After it has arrived via deep strike, the Meiotic Spore may &apos;drift&apos; D6&quot; in any direction its owning player chooses in a subsequent Movement phase, but may not move normally, assault, etc. This movement is unaffected by Difficult Terrain.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Detonation" typeId="ccb3-7790-3139-7975" typeName="Abilities" hidden="false" id="ebd8-9470-6958-7416" page="73" publicationId="2523-c82d-5a2f-e23d">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">In the owing player&apos;s Shooting phase, if they wish it, or, if for any reason a Meiotic Spore comes within 2&quot; of an enemy model, it detonates immediately. Resolve the Meiotic spore attack listed with the blast marker centred on the spore. After resolving the attack, remove the spore from play as a casualty and place D6-2 Spore mines on its former location, just as you would place a deep striking unit. These spore mines then act exactly as they would normally from this point onwards.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Living Weapon" typeId="ccb3-7790-3139-7975" typeName="Abilities" hidden="false" id="c63d-950e-3757-23f9" publicationId="2523-c82d-5a2f-e23d" page="73">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Neither Meiotic Spores, nor the spore mines they generate, are ever classed as scoring units, nor do they award the enemy Kill points/Victory points when they are destroyed.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Stone-Crusher Carnifex" hidden="false" id="7b86-9b69-bc88-8549" publicationId="2523-c82d-5a2f-e23d" page="74">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="195"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Monstrous Creature" id="29a8-cf90-ce97-f2f3" hidden="false" type="rule" targetId="6b1b-944b-162c-6851"/>
+        <infoLink name="Crushing Claws" id="cd86-6a9a-1df9-2dd0" hidden="false" type="profile" targetId="2d7b-ae8e-20dd-559d"/>
+        <infoLink name="Instinctive Behaviour - Feed" id="e97b-cfdd-4d36-8975" hidden="false" type="profile" targetId="033b-00cf-e0e1-c66c"/>
+        <infoLink name="Fearless" id="b862-64fe-0ac6-53f2" hidden="false" type="profile" targetId="1380-eda3-7a3b-055c"/>
+        <infoLink name="Living Battering Ram" id="6f08-bfae-a0f6-5fc0" hidden="false" targetId="1cf6-a779-a032-78d5" type="profile"/>
+        <infoLink name="Regeneration" id="006c-e667-dff7-9417" hidden="false" type="profile" targetId="e8d9-c24c-0ada-0f4a"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Stone Crusher" typeId="ccb3-7790-3139-7975" typeName="Abilities" hidden="false" id="20fc-8a1c-81ca-f534">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">The Stone-Crusher Carnifex counts as being equipped with assault grenades, and in addition increases all rolls on damage charts against Vehicles and Buildings by +1. In Cities of Death games, a Stone-crusher Carnifex counts as having the Wrecker Stratagem.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="It will not Die!" typeId="ccb3-7790-3139-7975" typeName="Abilities" hidden="false" id="3363-4a24-29fb-88a5">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">The Stone-crusher Carnifex has the Regenerate biomorph as per Codex Tyranids, and may re-roll results of &apos;1&apos; when attempting to regenerate lost wounds.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Stone-Crusher Carnifex" typeId="0967-823d-dd82-4e47" typeName="Unit" hidden="false" id="5789-f809-b266-2eab">
+          <characteristics>
+            <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">3</characteristic>
+            <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">2</characteristic>
+            <characteristic name="S" typeId="09af-e927-0c3c-9d88">9</characteristic>
+            <characteristic name="T" typeId="ff29-f8b2-5b20-b686">6</characteristic>
+            <characteristic name="W" typeId="4a81-ac45-a71c-c71e">4</characteristic>
+            <characteristic name="I" typeId="8517-a46c-d6df-9c75">1</characteristic>
+            <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+            <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">8</characteristic>
+            <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">2+</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
   </sharedSelectionEntries>
 </catalogue>
